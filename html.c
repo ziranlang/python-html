@@ -57,6 +57,5 @@ static Value escape_html(Value context, Value args) {
 }
 
 static void zx_module_init(void) {
-  zxv_export("escape", zxv_bind(escape_html, zx_null()),
-             "(s: string, quote?: boolean) => string");
+  zxv_export("escape", zxv_bind(escape_html, zx_null()));
 }
